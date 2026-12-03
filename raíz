@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Árbol de decisión interactivo"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/arbol-decision.git
+git push -u origin main
